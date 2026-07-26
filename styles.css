@@ -2880,3 +2880,137 @@ a:focus-visible {
     width: min(48%, 130px);
   }
 }
+
+/* --------------------------------------------------------------------------
+   Compact site rhythm
+   Reduce oversized blank areas while preserving the editorial hierarchy.
+   -------------------------------------------------------------------------- */
+
+.research-main {
+  padding-top: clamp(2rem, 4.5vw, 4.5rem);
+  padding-bottom: clamp(3.5rem, 6vw, 6rem);
+}
+
+.research-hero {
+  padding-bottom: clamp(2.5rem, 4.5vw, 4.5rem);
+}
+
+.research-illustration {
+  margin-bottom: clamp(2.5rem, 4.5vw, 4.5rem);
+}
+
+.research-question {
+  padding-block: clamp(2rem, 3.5vw, 3.25rem);
+}
+
+.research-programs,
+.research-approach,
+.research-close {
+  margin-top: clamp(3.5rem, 6.5vw, 6.5rem);
+}
+
+.research-program {
+  padding-block: clamp(1.5rem, 2.75vw, 2.5rem);
+}
+
+.research-approach {
+  padding: clamp(2.25rem, 4vw, 4rem);
+}
+
+.approach-flow {
+  margin-top: clamp(2rem, 3.5vw, 3.5rem);
+}
+
+.insights-shell {
+  padding-top: clamp(3rem, 5vw, 5rem);
+  padding-bottom: clamp(4rem, 6.5vw, 6.5rem);
+}
+
+.insights-header {
+  padding-bottom: clamp(2.75rem, 4.5vw, 4.5rem);
+}
+
+.featured-insight {
+  padding-block: clamp(1.75rem, 3.25vw, 3rem);
+}
+
+.insights-index-header {
+  padding-top: clamp(3.25rem, 5.5vw, 5.5rem);
+}
+
+.contact-main {
+  padding-top: clamp(3rem, 5vw, 5rem);
+  padding-bottom: clamp(4rem, 6.5vw, 6.5rem);
+}
+
+.contact-header {
+  margin-bottom: clamp(2.5rem, 4.5vw, 4.5rem);
+}
+
+.contact-panel {
+  min-height: 430px;
+  padding: clamp(1.5rem, 2.25vw, 2.25rem);
+}
+
+.contact-number {
+  margin-bottom: clamp(1.75rem, 3vw, 3rem);
+}
+
+.contact-panel-body {
+  margin-top: clamp(1.5rem, 2.5vw, 2.5rem);
+}
+
+.publications-main {
+  padding-top: clamp(3rem, 5vw, 5.5rem);
+  padding-bottom: clamp(4rem, 6.5vw, 6.5rem);
+}
+
+.publications-header {
+  margin-bottom: clamp(3rem, 5vw, 5rem);
+}
+
+.publication-feature {
+  gap: clamp(1.75rem, 4vw, 4rem);
+  padding: clamp(1.75rem, 3.5vw, 3.25rem);
+}
+
+.cover-features,
+.publication-archive {
+  margin-top: clamp(3.5rem, 6vw, 6rem);
+}
+
+.publication-year {
+  padding-block: clamp(1.75rem, 3vw, 2.75rem);
+}
+
+.people-main {
+  padding-top: clamp(2rem, 3vw, 3rem);
+  padding-bottom: clamp(4rem, 6.5vw, 6.5rem);
+}
+
+.people-page .people-main .pi-section {
+  padding-top: clamp(3rem, 5vw, 5rem);
+}
+
+.people-page .pi-biography {
+  margin-top: 2rem;
+}
+
+.people-page .research-interests,
+.people-page .alumni-section {
+  margin-top: clamp(3.5rem, 6vw, 6rem);
+}
+
+.people-page .interest-grid {
+  margin-top: clamp(2rem, 3.5vw, 3.5rem);
+}
+
+@media (max-width: 700px) {
+  .home {
+    padding-bottom: 3rem;
+  }
+
+  .contact-panel {
+    min-height: 0;
+  }
+}
