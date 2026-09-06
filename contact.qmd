@@ -1,71 +1,22 @@
 ---
 title: "Contact"
-description: "Contact information and address details for FengLab."
-page-layout: full
+description: "Get in touch with FengLab."
+page-layout: article
 toc: false
-body-classes: contact-page
 ---
 
-```{=html}
-<main class="contact-main" aria-labelledby="contact-title">
-  <header class="contact-header">
-    <p class="contact-kicker">FengLab</p>
-    <h1 id="contact-title">Contact</h1>
-    <p>For research, collaboration, training, and employment inquiries, please contact the lab using the information below.</p>
-  </header>
+We welcome conversations about research, collaboration, and joining the lab.
 
-  <div class="contact-grid">
-    <section class="contact-panel" aria-labelledby="contact-information-title">
-      <p class="contact-number" aria-hidden="true">01</p>
-      <h2 id="contact-information-title">Contact Information</h2>
-      <div class="contact-panel-body">
-        <div class="contact-detail">
-          <p class="contact-label">Principal Investigator</p>
-          <p>Yupeng Feng</p>
-        </div>
+## Get in touch
 
-        <div class="contact-detail">
-          <p class="contact-label">Email</p>
-          <p><a href="mailto:fengyupeng@him.cas.cn">fengyupeng@him.cas.cn</a></p>
-        </div>
+**Yupeng Feng** · Principal Investigator  
+[fengyupeng@him.cas.cn](mailto:fengyupeng@him.cas.cn)
 
-        <div class="contact-note">
-          <p>Please use a clear subject line and briefly describe the purpose of your inquiry.</p>
-        </div>
-      </div>
-    </section>
+## Find us
 
-    <section class="contact-panel" aria-labelledby="mailing-address-title">
-      <p class="contact-number" aria-hidden="true">02</p>
-      <h2 id="mailing-address-title">Mailing Address</h2>
-      <div class="contact-panel-body">
-        <address>
-          <strong>FengLab</strong><br>
-          150 Dongfang Street, Xiasha Subdistrict<br>
-          Qiantang District, Hangzhou<br>
-          Zhejiang Province 310018<br>
-          China
-        </address>
+**FengLab**  
+Hangzhou Institute of Medicine, Chinese Academy of Sciences  
+150 Dongfang Street, Xiasha Subdistrict, Qiantang District  
+Hangzhou, Zhejiang 310018, China
 
-        <p class="contact-placeholder">Use this address for letters and standard postal correspondence.</p>
-      </div>
-    </section>
-
-    <section class="contact-panel" aria-labelledby="shipping-address-title">
-      <p class="contact-number" aria-hidden="true">03</p>
-      <h2 id="shipping-address-title">Shipping Address</h2>
-      <div class="contact-panel-body">
-        <address>
-          <strong>FengLab — Deliveries</strong><br>
-          150 Dongfang Street, Xiasha Subdistrict<br>
-          Qiantang District, Hangzhou<br>
-          Zhejiang Province 310018<br>
-          China
-        </address>
-
-        <p class="contact-placeholder">For time-sensitive, courier, or laboratory deliveries, confirm the recipient and complete address before shipping.</p>
-      </div>
-    </section>
-  </div>
-</main>
-```
+Please email us to arrange a visit.

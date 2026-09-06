@@ -3014,3 +3014,13 @@ a:focus-visible {
     min-height: 0;
   }
 }
+
+/* Official resort photos for the planned winter retreat. */
+.retreat-gallery { margin: 1.75rem 0 1rem; }
+.retreat-gallery-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 1rem; align-items: stretch; }
+.retreat-gallery-grid img { display: block; width: 100%; height: 100%; min-height: 220px; max-height: 340px; object-fit: cover; border-radius: 10px; }
+.retreat-gallery figcaption { margin-top: .65rem; font-size: .85rem; color: #626b66; }
+@media (max-width: 600px) {
+  .retreat-gallery-grid { grid-template-columns: 1fr; }
+  .retreat-gallery-grid img { height: auto; min-height: 0; max-height: none; }
+}

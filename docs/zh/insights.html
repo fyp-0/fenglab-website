@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="zh-Hans" xml:lang="zh-Hans"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -13,10 +13,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -43,10 +46,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-158031087360bce0ff56dc785ce39e06.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-445b8638c3d06994fee0907d791121c4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -106,7 +109,7 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="../styles.css?v=20260726-14">
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
 
 <script type="text/javascript">
 const typesetMath = (el) => {
@@ -206,7 +209,7 @@ window.Quarto = {
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-    <h5 class="quarto-listing-category-title">分类</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">全部 <span class="quarto-category-count">(3)</span></div><div class="category" data-category="JUU2JTk1JUIwJUU2JThEJUFFJUU0JUI4JThFJUU0JUJBJUJBJUU1JUI3JUE1JUU2JTk5JUJBJUU4JTgzJUJE">数据与人工智能 <span class="quarto-category-count">(1)</span></div><div class="category" data-category="JUU2JTk2JUI5JUU2JUIzJTk1">方法 <span class="quarto-category-count">(1)</span></div><div class="category" data-category="JUU3JUEwJTk0JUU3JUE5JUI2JUU3JTkwJTg2JUU1JUJGJUI1">研究理念 <span class="quarto-category-count">(1)</span></div><div class="category" data-category="JUU4JUFFJUJBJUU2JTk2JTg3">论文 <span class="quarto-category-count">(1)</span></div><div class="category" data-category="JUU5JTk4JTg1JUU4JUFGJUJCJUU3JUFDJTk0JUU4JUFFJUIw">阅读笔记 <span class="quarto-category-count">(1)</span></div></div></div>
+    <h5 class="quarto-listing-category-title">分类</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">全部 <span class="quarto-category-count">(4)</span></div><div class="category" data-category="JUU2JTk1JUIwJUU2JThEJUFFJUU0JUI4JThFJUU0JUJBJUJBJUU1JUI3JUE1JUU2JTk5JUJBJUU4JTgzJUJE">数据与人工智能 <span class="quarto-category-count">(1)</span></div><div class="category" data-category="JUU2JTk2JUI5JUU2JUIzJTk1">方法 <span class="quarto-category-count">(1)</span></div><div class="category" data-category="JUU3JUEwJTk0JUU3JUE5JUI2JUU3JTkwJTg2JUU1JUJGJUI1">研究理念 <span class="quarto-category-count">(1)</span></div><div class="category" data-category="JUU3JUIzJUJCJUU3JUJCJTlGJUU1JTg1JThEJUU3JTk2JUFCJUU1JUFEJUE2">系统免疫学 <span class="quarto-category-count">(1)</span></div><div class="category" data-category="JUU4JUFFJUJBJUU2JTk2JTg3">论文 <span class="quarto-category-count">(1)</span></div><div class="category" data-category="JUU5JTk4JTg1JUU4JUFGJUJCJUU3JUFDJTk0JUU4JUFFJUIw">阅读笔记 <span class="quarto-category-count">(2)</span></div></div></div>
 <!-- main -->
 <main class="content column-page-left" id="quarto-document-content">
 <nav class="en-site-navbar" aria-label="Primary navigation">
@@ -298,12 +301,12 @@ FengLab 思想笔记
 </div>
 <div class="featured-copy">
 <p class="insight-meta">
-<span>研究理念</span><time datetime="2026-07-25">2026 年 7 月 25 日</time><span>示例内容</span>
+<span>阅读笔记</span><time datetime="2026-09-05">2026 年 9 月 5 日</time>
 </p>
-<section id="发现个体免疫函数意味着什么" class="level2">
-<h2 class="anchored" data-anchor-id="发现个体免疫函数意味着什么">“发现个体免疫函数”意味着什么？</h2>
-<p>这是一篇示例文章提纲，讨论如何以 <span class="math inline">\(y_i=f_i(x)\)</span> 为工作模型，组织关于免疫扰动、个体差异与可测量结果的科学问题。</p>
-<p><a href="../zh/insights/zh-individual-immune-function/index.html" class="read-insight">阅读洞见 →</a></p>
+<section id="系统疫苗学与人类免疫的组织架构" class="level2">
+<h2 class="anchored" data-anchor-id="系统疫苗学与人类免疫的组织架构">系统疫苗学与人类免疫的组织架构</h2>
+<p>从个体免疫函数的视角阅读 Bali Pulendran 的 Nature 综述。</p>
+<p><a href="../zh/insights/systems-vaccinology-human-immunity/index.html" class="read-insight">阅读洞见 →</a></p>
 </section>
 </div>
 <div class="featured-mark" aria-hidden="true">
@@ -330,7 +333,31 @@ FengLab 思想笔记
 </div>
 <div id="listing-insights-zh-listing" class="quarto-listing quarto-listing-container-default">
 <div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="JUU3JUEwJTk0JUU3JUE5JUI2JUU3JTkwJTg2JUU1JUJGJUI1" data-listing-date-sort="1784962800000" data-listing-file-modified-sort="1784966702717" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="18">
+<div class="quarto-post image-right" data-index="0" data-categories="JUU5JTk4JTg1JUU4JUFGJUJCJUU3JUFDJTk0JUU4JUFFJUIwJTJDJUU3JUIzJUJCJUU3JUJCJTlGJUU1JTg1JThEJUU3JTk2JUFCJUU1JUFEJUE2" data-listing-date-sort="1788591600000" data-listing-file-modified-sort="1788667665667" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="37">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../zh/insights/systems-vaccinology-human-immunity/index.html" class="no-external">系统疫苗学与人类免疫的组织架构</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('JUU5JTk4JTg1JUU4JUFGJUJCJUU3JUFDJTk0JUU4JUFFJUIw'); return false;">阅读笔记</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('JUU3JUIzJUJCJUU3JUJCJTlGJUU1JTg1JThEJUU3JTk2JUFCJUU1JUFEJUE2'); return false;">系统免疫学</div>
+
+</div>
+<div class="delink listing-description"><a href="../zh/insights/systems-vaccinology-human-immunity/index.html" class="no-external">
+<p>从个体免疫函数的视角阅读 Bali Pulendran 的 Nature 综述。</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="../zh/insights/systems-vaccinology-human-immunity/index.html" class="no-external">
+<div class="listing-date">
+2026年9月5日
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="1" data-categories="JUU3JUEwJTk0JUU3JUE5JUI2JUU3JTkwJTg2JUU1JUJGJUI1" data-listing-date-sort="1784962800000" data-listing-file-modified-sort="1784966702717" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="18">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="../zh/insights/zh-individual-immune-function/index.html" class="no-external">“发现个体免疫函数”意味着什么？</a>
@@ -352,7 +379,7 @@ FengLab 思想笔记
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="1" data-categories="JUU5JTk4JTg1JUU4JUFGJUJCJUU3JUFDJTk0JUU4JUFFJUIwJTJDJUU4JUFFJUJBJUU2JTk2JTg3" data-listing-date-sort="1784358000000" data-listing-file-modified-sort="1784966703153" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="21">
+<div class="quarto-post image-right" data-index="2" data-categories="JUU5JTk4JTg1JUU4JUFGJUJCJUU3JUFDJTk0JUU4JUFFJUIwJTJDJUU4JUFFJUJBJUU2JTk2JTg3" data-listing-date-sort="1784358000000" data-listing-file-modified-sort="1784966703153" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="21">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="../zh/insights/zh-reading-notes/index.html" class="no-external">如何从个体差异的视角阅读一篇论文</a>
@@ -376,7 +403,7 @@ FengLab 思想笔记
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="2" data-categories="JUU2JTk1JUIwJUU2JThEJUFFJUU0JUI4JThFJUU0JUJBJUJBJUU1JUI3JUE1JUU2JTk5JUJBJUU4JTgzJUJEJTJDJUU2JTk2JUI5JUU2JUIzJTk1" data-listing-date-sort="1783753200000" data-listing-file-modified-sort="1784966703601" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="21">
+<div class="quarto-post image-right" data-index="3" data-categories="JUU2JTk1JUIwJUU2JThEJUFFJUU0JUI4JThFJUU0JUJBJUJBJUU1JUI3JUE1JUU2JTk5JUJBJUU4JTgzJUJEJTJDJUU2JTk2JUI5JUU2JUIzJTk1" data-listing-date-sort="1783753200000" data-listing-file-modified-sort="1784966703601" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="21">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="../zh/insights/zh-data-ai-notes/index.html" class="no-external">人工智能可以如何帮助我们研究免疫差异？</a>

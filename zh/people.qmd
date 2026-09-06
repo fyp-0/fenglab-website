@@ -72,62 +72,8 @@ body-classes: "people-page zh-page"
 </dl>
 </div>
 </article>
-<article class="member-profile" aria-label="郭丽娜个人简介">
-<img class="member-photo" src="../images/people/guolina.jpeg" alt="郭丽娜">
-<div class="member-content">
-<h3>郭丽娜，硕士</h3>
-<dl class="member-details">
-<div>
-<dt>职位</dt>
-<dd>生命科学研究专员</dd>
-</div>
-<div>
-<dt>单位</dt>
-<dd>中国科学院杭州医学研究所（HIM）</dd>
-</div>
-<div>
-<dt>邮箱</dt>
-<dd><a href="mailto:2570874851@qq.com">2570874851@qq.com</a></dd>
-</div>
-<div>
-<dt>入组时间</dt>
-<dd>2025 年 12 月</dd>
-</div>
-<div>
-<dt>专长</dt>
-<dd>细胞生物学硕士；化学发光检测试剂盒开发。</dd>
-</div>
-</dl>
-</div>
-</article>
-<article class="member-profile" aria-label="王剑峰个人简介">
-<img class="member-photo" src="../images/people/wangjianfeng.jpg" alt="王剑峰">
-<div class="member-content">
-<h3>王剑峰</h3>
-<dl class="member-details">
-<div>
-<dt>职位</dt>
-<dd>生命科学研究专员</dd>
-</div>
-<div>
-<dt>单位</dt>
-<dd>中国科学院杭州医学研究所（HIM）</dd>
-</div>
-<div>
-<dt>邮箱</dt>
-<dd><a href="mailto:1018770369@qq.com">1018770369@qq.com</a></dd>
-</div>
-<div>
-<dt>入组时间</dt>
-<dd>2025 年 10 月</dd>
-</div>
-<div>
-<dt>专长</dt>
-<dd>体外诊断（IVD）产品开发。</dd>
-</div>
-</dl>
-</div>
-</article>
+
+
 <article class="member-profile" aria-label="耿宏恩个人简介">
 <img class="member-photo" src="../images/people/genghongen.jpg" alt="耿宏恩">
 <div class="member-content">
@@ -187,7 +133,70 @@ body-classes: "people-page zh-page"
 </section>
 <section class="alumni-section" aria-labelledby="alumni-heading">
 <h2 id="alumni-heading" class="alumni-title">往届成员</h2>
-<p>往届成员姓名、在 FengLab 期间的职位及现任职位将随着团队发展陆续更新。</p>
+<article class="member-profile" aria-label="郭丽娜个人简介">
+<img class="member-photo" src="../images/people/guolina.jpeg" alt="郭丽娜">
+<div class="member-content">
+<h3>郭丽娜，硕士</h3>
+<dl class="member-details">
+<div>
+<dt>职位</dt>
+<dd>生命科学研究专员</dd>
+</div>
+<div>
+<dt>单位</dt>
+<dd>中国科学院杭州医学研究所（HIM）</dd>
+</div>
+<div>
+<dt>邮箱</dt>
+<dd><a href="mailto:2570874851@qq.com">2570874851@qq.com</a></dd>
+</div>
+<div>
+<dt>入组时间</dt>
+<dd>2025 年 12 月</dd>
+</div>
+<div>
+<dt>专长</dt>
+<dd>细胞生物学硕士；化学发光检测试剂盒开发。</dd>
+</div>
+<div>
+<dt>离组时间</dt>
+<dd>2026 年 8 月</dd>
+</div>
+</dl>
+</div>
+</article>
+<article class="member-profile" aria-label="王剑峰个人简介">
+<img class="member-photo" src="../images/people/wangjianfeng.jpg" alt="王剑峰">
+<div class="member-content">
+<h3>王剑峰</h3>
+<dl class="member-details">
+<div>
+<dt>职位</dt>
+<dd>生命科学研究专员</dd>
+</div>
+<div>
+<dt>单位</dt>
+<dd>中国科学院杭州医学研究所（HIM）</dd>
+</div>
+<div>
+<dt>邮箱</dt>
+<dd><a href="mailto:1018770369@qq.com">1018770369@qq.com</a></dd>
+</div>
+<div>
+<dt>入组时间</dt>
+<dd>2025 年 10 月</dd>
+</div>
+<div>
+<dt>专长</dt>
+<dd>体外诊断（IVD）产品开发。</dd>
+</div>
+<div>
+<dt>离组时间</dt>
+<dd>2026 年 8 月</dd>
+</div>
+</dl>
+</div>
+</article>
 </section>
 </main>
 ```

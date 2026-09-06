@@ -5,8 +5,14 @@ description: "Life beyond the bench at the Feng Lab."
 
 ## Life in the lab
 
-Science is a collaborative and creative endeavor. This page will collect photographs and stories from lab celebrations, retreats, conferences, and community activities.
+FengLab is just getting started, and our shared photos and stories are still to come. For now, this illustration imagines the everyday lab life we hope to build together.
+
+![A small team with open minds: researchers in different roles discuss ideas around one table, listening and contributing as equals.](images/lab-life/small-team-open-minds.png){width=100%}
+
+*An imagined view of our future lab life, not a depiction of actual members or events.*
 
 ## Lab culture
 
-We value curiosity, generosity, rigorous thinking, open discussion, and enjoying the process of discovery together.
+A small team, focused work, rigorous discussion, and open minds. We challenge ideas thoughtfully and treat the people behind them with respect.
+
+Whether PI, postdoc, student, or technician, our roles and responsibilities may differ, but every voice deserves to be heard and every person deserves equal respect.

@@ -73,62 +73,8 @@ body-classes: people-page
 </dl>
 </div>
 </article>
-<article class="member-profile" aria-label="Guo Lina profile">
-<img class="member-photo" src="images/people/guolina.jpeg" alt="Portrait of Guo Lina">
-<div class="member-content">
-<h3>Guo Lina, M.S.</h3>
-<dl class="member-details">
-<div>
-<dt>Title</dt>
-<dd>Life Science Research Professional</dd>
-</div>
-<div>
-<dt>Affiliation</dt>
-<dd>Hangzhou Institute of Medicine (HIM), Chinese Academy of Sciences</dd>
-</div>
-<div>
-<dt>Email</dt>
-<dd><a href="mailto:2570874851@qq.com">2570874851@qq.com</a></dd>
-</div>
-<div>
-<dt>Joined</dt>
-<dd>December 2025</dd>
-</div>
-<div>
-<dt>Expertise</dt>
-<dd>M.S. in Cell Biology; development of chemiluminescence assay kits.</dd>
-</div>
-</dl>
-</div>
-</article>
-<article class="member-profile" aria-label="Wang Jianfeng profile">
-<img class="member-photo" src="images/people/wangjianfeng.jpg" alt="Portrait of Wang Jianfeng">
-<div class="member-content">
-<h3>Wang Jianfeng</h3>
-<dl class="member-details">
-<div>
-<dt>Title</dt>
-<dd>Life Science Research Professional</dd>
-</div>
-<div>
-<dt>Affiliation</dt>
-<dd>Hangzhou Institute of Medicine (HIM), Chinese Academy of Sciences</dd>
-</div>
-<div>
-<dt>Email</dt>
-<dd><a href="mailto:1018770369@qq.com">1018770369@qq.com</a></dd>
-</div>
-<div>
-<dt>Joined</dt>
-<dd>October 2025</dd>
-</div>
-<div>
-<dt>Expertise</dt>
-<dd>In vitro diagnostic (IVD) development.</dd>
-</div>
-</dl>
-</div>
-</article>
+
+
 <article class="member-profile" aria-label="Geng Hongen profile">
 <img class="member-photo" src="images/people/genghongen.jpg" alt="Portrait of Geng Hongen">
 <div class="member-content">
@@ -188,7 +134,70 @@ body-classes: people-page
 </section>
 <section class="alumni-section" aria-labelledby="alumni-heading">
 <h2 id="alumni-heading" class="alumni-title">Alumni</h2>
-<p>Alumni names, roles in FengLab, and current positions will be added here as the lab community grows.</p>
+<article class="member-profile" aria-label="Guo Lina profile">
+<img class="member-photo" src="images/people/guolina.jpeg" alt="Portrait of Guo Lina">
+<div class="member-content">
+<h3>Guo Lina, M.S.</h3>
+<dl class="member-details">
+<div>
+<dt>Title</dt>
+<dd>Life Science Research Professional</dd>
+</div>
+<div>
+<dt>Affiliation</dt>
+<dd>Hangzhou Institute of Medicine (HIM), Chinese Academy of Sciences</dd>
+</div>
+<div>
+<dt>Email</dt>
+<dd><a href="mailto:2570874851@qq.com">2570874851@qq.com</a></dd>
+</div>
+<div>
+<dt>Joined</dt>
+<dd>December 2025</dd>
+</div>
+<div>
+<dt>Expertise</dt>
+<dd>M.S. in Cell Biology; development of chemiluminescence assay kits.</dd>
+</div>
+<div>
+<dt>Left</dt>
+<dd>August 2026</dd>
+</div>
+</dl>
+</div>
+</article>
+<article class="member-profile" aria-label="Wang Jianfeng profile">
+<img class="member-photo" src="images/people/wangjianfeng.jpg" alt="Portrait of Wang Jianfeng">
+<div class="member-content">
+<h3>Wang Jianfeng</h3>
+<dl class="member-details">
+<div>
+<dt>Title</dt>
+<dd>Life Science Research Professional</dd>
+</div>
+<div>
+<dt>Affiliation</dt>
+<dd>Hangzhou Institute of Medicine (HIM), Chinese Academy of Sciences</dd>
+</div>
+<div>
+<dt>Email</dt>
+<dd><a href="mailto:1018770369@qq.com">1018770369@qq.com</a></dd>
+</div>
+<div>
+<dt>Joined</dt>
+<dd>October 2025</dd>
+</div>
+<div>
+<dt>Expertise</dt>
+<dd>In vitro diagnostic (IVD) development.</dd>
+</div>
+<div>
+<dt>Left</dt>
+<dd>August 2026</dd>
+</div>
+</dl>
+</div>
+</article>
 </section>
 </main>
 ```

@@ -1,12 +1,44 @@
 ---
 title: "Upcoming"
-description: "Upcoming Feng Lab seminars, meetings, presentations, and events."
+description: "Upcoming FengLab events, academic visits, and opportunities to connect."
 ---
 
 ## Upcoming events
 
-Seminars, conference presentations, laboratory meetings, workshops, and other upcoming Feng Lab activities will be listed here.
+### Winter lab retreat — a hot-spring getaway
 
-## Invite the lab
+**Winter 2026–27 · Approximately two days · Tentative**
+
+A winter treat for the FengLab team: we are planning a two-day hot-spring getaway to relax, spend time together, and celebrate the team’s work. We are considering the destination linked below; dates, duration, and arrangements are still to be confirmed.
+
+```{=html}
+<figure class="retreat-gallery">
+  <div class="retreat-gallery-grid">
+    <img src="images/events/ninghai-forest-retreat.jpg" alt="Wooden terraces and a stone path among tall forest trees" width="1600" height="1067" loading="lazy">
+    <img src="images/events/ninghai-forest-hot-spring.jpg" alt="Forest hot-spring resort buildings illuminated at night" width="632" height="260" loading="lazy">
+  </div>
+  <figcaption>Ninghai Forest Hot Spring: woodland paths and the resort at night. Photos from <a href="http://www.hotspring.com.cn/">hotspring.com.cn</a>.</figcaption>
+</figure>
+```
+
+[Explore the proposed hot-spring destination →](http://www.hotspring.com.cn/)
+
+## Visits and invitations
+
+### Welcoming two Stanford PhD students
+
+**Summer 2027 · Planned visit**
+
+We are planning to welcome two PhD students from Stanford University to FengLab next summer for scientific exchange and time with the team. Visitor introductions, dates, and the program will be shared once arrangements are confirmed.
+
+### Come give a talk at FengLab
+
+We would love to host visiting speakers for **in-person talks and scientific discussions at our lab in Hangzhou**. We welcome conversations across immunology, vaccines, single-cell and multi-omics research, computational biology, and related fields.
+
+If you would like to share your work with the team, please get in touch. We will coordinate the visit and talk arrangements with you, including scheduling and local logistics.
+
+Email [fengyupeng@him.cas.cn](mailto:fengyupeng@him.cas.cn) with a brief introduction, a proposed topic, and your preferred dates, or visit our [Contact](contact.qmd) page.
+
+### Invite the lab
 
 For speaking invitations, scientific meetings, or collaborative events, please visit the [Contact](contact.qmd) page.

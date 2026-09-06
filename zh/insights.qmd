@@ -7,6 +7,7 @@ body-classes: "insights-page zh-page"
 listing:
   id: insights-zh-listing
   contents:
+    - "insights/systems-vaccinology-human-immunity/index.qmd"
     - "insights/zh-individual-immune-function/index.qmd"
     - "insights/zh-reading-notes/index.qmd"
     - "insights/zh-data-ai-notes/index.qmd"
@@ -47,13 +48,13 @@ FengLab 在这里分享与人类免疫相关的科学观点、问题、阅读笔
 :::
 
 ::: {.featured-copy}
-<p class="insight-meta"><span>研究理念</span><time datetime="2026-07-25">2026 年 7 月 25 日</time><span>示例内容</span></p>
+<p class="insight-meta"><span>阅读笔记</span><time datetime="2026-09-05">2026 年 9 月 5 日</time></p>
 
-## “发现个体免疫函数”意味着什么？
+## 系统疫苗学与人类免疫的组织架构
 
-这是一篇示例文章提纲，讨论如何以 $y_i=f_i(x)$ 为工作模型，组织关于免疫扰动、个体差异与可测量结果的科学问题。
+从个体免疫函数的视角阅读 Bali Pulendran 的 Nature 综述。
 
-[阅读洞见 →](insights/zh-individual-immune-function/index.qmd){.read-insight}
+[阅读洞见 →](insights/systems-vaccinology-human-immunity/index.qmd){.read-insight}
 :::
 
 ::: {.featured-mark aria-hidden="true"}

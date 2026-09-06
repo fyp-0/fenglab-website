@@ -2,6 +2,8 @@
   {
     "listing": "/insights.html",
     "items": [
+      "/insights/systems-vaccinology-human-immunity/index.html",
+      "/zh/insights/systems-vaccinology-human-immunity/index.html",
       "/insights/sample-individual-immune-function/index.html",
       "/insights/sample-reading-notes/index.html",
       "/insights/sample-data-ai-notes/index.html"
@@ -10,6 +12,7 @@
   {
     "listing": "/zh/insights.html",
     "items": [
+      "/zh/insights/systems-vaccinology-human-immunity/index.html",
       "/zh/insights/zh-individual-immune-function/index.html",
       "/zh/insights/zh-reading-notes/index.html",
       "/zh/insights/zh-data-ai-notes/index.html"

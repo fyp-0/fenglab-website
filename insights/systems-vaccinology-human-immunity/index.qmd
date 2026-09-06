@@ -1,0 +1,30 @@
+---
+title: "Systems vaccinology and the architecture of human immunity"
+date: "2026-09-05"
+categories:
+  - Reading Notes
+  - Systems Immunology
+description: "Reading Bali Pulendran’s Nature review through the lens of individual immune function."
+---
+
+## The central idea
+
+Bali Pulendran’s review presents vaccination as a controlled way to study human immunity. Multi-omics can connect baseline immune states and early responses to the strength and persistence of later immunity. Translating these insights into clinical practice remains a challenge.
+
+## Questions for FengLab
+
+Through the lens of $y_i=f_i(x)$, this suggests questions for discussion:
+
+- Which measurements of $x$ help distinguish an individual’s response from a population average?
+- How should $y_i$ represent both response magnitude and durability?
+- What prospective experiment would test whether an inferred $f_i$ predicts a new perturbation?
+
+These are our reading questions, not conclusions established by the review.
+
+## Source
+
+Pulendran, B. [Systems vaccinology and the architecture of human immunity](https://www.nature.com/articles/s41586-026-10753-8). *Nature* **656**, 833–842 (2026). Published 26 August 2026. DOI: [10.1038/s41586-026-10753-8](https://doi.org/10.1038/s41586-026-10753-8).
+
+*This brief note is based on the publicly accessible abstract.*
+
+[← All insights](../../insights.qmd)

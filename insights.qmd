@@ -7,6 +7,7 @@ body-classes: insights-page
 listing:
   id: insights-en-listing
   contents:
+    - "insights/systems-vaccinology-human-immunity/index.qmd"
     - "insights/sample-individual-immune-function/index.qmd"
     - "insights/sample-reading-notes/index.qmd"
     - "insights/sample-data-ai-notes/index.qmd"
@@ -47,13 +48,13 @@ Featured insight
 :::
 
 ::: {.featured-copy}
-<p class="insight-meta"><span>Research Philosophy</span><time datetime="2026-07-25">July 25, 2026</time><span>Sample content</span></p>
+<p class="insight-meta"><span>Reading Notes</span><time datetime="2026-09-05">September 5, 2026</time></p>
 
-## What would it mean to discover an individual immune function?
+## Systems vaccinology and the architecture of human immunity
 
-A sample essay outline exploring how $y_i=f_i(x)$ can serve as a working model for organizing questions about immune perturbations, individual variation, and measurable outcomes.
+Reading Bali Pulendran’s Nature review through the lens of individual immune function.
 
-[Read insight →](insights/sample-individual-immune-function/index.qmd){.read-insight}
+[Read insight →](insights/systems-vaccinology-human-immunity/index.qmd){.read-insight}
 :::
 
 ::: {.featured-mark aria-hidden="true"}
