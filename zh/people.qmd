@@ -23,7 +23,7 @@ body-classes: "people-page zh-page"
 <dl class="pi-details">
 <div>
 <dt>职位</dt>
-<dd>特聘研究员（别被吓住，其实就是个副的，哈哈）</dd>
+<dd>特聘研究员</dd>
 </div>
 <div>
 <dt>单位</dt>
