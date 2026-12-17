@@ -9,27 +9,27 @@ body-classes: research-page
 ```{=html}
 <main class="research-main">
 <header class="research-hero">
-<p class="research-kicker">Our scientific program</p>
-<h1>From immune baseline<br>to immune outcome.</h1>
-<p class="research-lead">Why do people respond differently to the same biological challenge? We study how pre-existing immune states interact with vaccines, infection, and other perturbations to shape the magnitude, quality, breadth, and durability of human immunity.</p>
+<p class="research-kicker">Research</p>
+<h1>How immune baselines<br>shape protection</h1>
+<p class="research-lead">Long before a vaccine is given, age, past infections and the gut microbiome have already shaped the immune system. We study how this starting point influences which cells respond, which antibodies they produce and how long protection lasts.</p>
 </header>
 
 <figure class="research-illustration">
-<img src="images/research/fenglab-research-overview.png" alt="Illustrated journey from diverse human immune baselines through B-cell and antibody responses, microbiome–immune interactions, and precision vaccination">
+<img src="images/research/individual-immune-responses.png" alt="Three people, a monocyte and a lymphocyte, and a glycosylated antibody connected by lines that diverge into different immune responses" width="1983" height="793" fetchpriority="high">
 </figure>
 
 <section class="research-question" aria-labelledby="research-question-heading">
 <p class="research-section-label">The central question</p>
 <div>
-<h2 id="research-question-heading">Can an individual immune response be understood, predicted, and ultimately improved?</h2>
-<p>We connect immune state before a challenge with the cellular trajectories that follow it. This framework lets us move beyond population averages toward mechanistic and personalized models of human immunity.</p>
+<h2 id="research-question-heading">Which differences predict a response, and which ones cause it?</h2>
+<p>We compare samples from the same person before and after vaccination or infection. These observations guide experiments that test whether changing a particular cell state or signal alters the response.</p>
 </div>
 </section>
 
 <section class="research-programs" aria-labelledby="programs-heading">
 <div class="research-heading-row">
 <p class="research-section-label">Research programs</p>
-<h2 id="programs-heading">Four connected scales of discovery</h2>
+<h2 id="programs-heading">Four areas of research</h2>
 </div>
 
 <article class="research-program">
@@ -86,7 +86,7 @@ body-classes: research-page
 </ul>
 </div>
 <figure class="program-illustration">
-<img src="images/research/microbiome-immunity-line.png" alt="Line illustration of gut microbes and metabolites shaping T-cell help, B-cell activity, and antibody production">
+<img src="images/research/gut-immune-interface.png" alt="Gut microbes above the intestinal lining, with metabolites, immune cells and antibodies below" width="1706" height="922" loading="lazy">
 </figure>
 </article>
 

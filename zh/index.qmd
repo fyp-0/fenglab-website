@@ -1,24 +1,44 @@
 ---
 title: "Feng Lab"
-description: "探索、预测并设计人类免疫健康的未来。"
+description: "遗传、发育、环境和生活经历共同塑造了每个人的免疫系统。我们希望揭示免疫差异背后的生物学规律，预测个体的免疫状态在健康与疾病中如何变化，并据此探索新的干预方式。"
 page-layout: full
 toc: false
 body-classes: "home-page zh-page"
 ---
 
 ```{=html}
-<main class="home" aria-labelledby="home-title">
-  <h1 id="home-title">Feng Lab</h1>
-
-  <section class="home-layout" aria-label="Feng Lab 的使命与科学框架">
-    <div class="mission-note">
-      <p>每个人都拥有独特的免疫系统，它由共同的生物学规律、遗传背景、个体发育、生活环境和人生经历共同塑造。</p>
-      <p>我们的目标是揭示支配这些免疫系统的内在算法，从而让每个人的免疫健康在未来都能够被理解、预测并改善。</p>
-    </div>
+<div class="home" aria-labelledby="home-title">
+  <div class="home-layout">
+    <header class="home-intro">
+      <p class="home-field">人类系统免疫学</p>
+      <h1 id="home-title">Feng Lab</h1>
+      <p class="home-question">每个人的免疫系统为何各不相同？</p>
+      <p class="home-summary">遗传、发育、环境和生活经历共同塑造了每个人的免疫系统。我们希望揭示免疫差异背后的生物学规律，预测个体的免疫状态在健康与疾病中如何变化，并据此探索新的干预方式。</p>
+      <div class="home-actions">
+        <a href="research.qmd">研究方向 <span aria-hidden="true">→</span></a>
+        <a href="publications.qmd">发表论文 <span aria-hidden="true">→</span></a>
+      </div>
+    </header>
 
     <figure class="philosophy-figure">
-      <img src="../images/fenglab-Philosophy.png" alt="Feng Lab 科学理念：发现个体免疫函数，根据输入预测免疫结果，并为期望的结果设计输入">
+      <img src="../images/individual-immunity.png" alt="以个体免疫函数为核心，描绘免疫状态、阐明机制、设计干预策略。">
     </figure>
+  </div>
+
+  <section class="immune-model" aria-labelledby="model-heading">
+    <div>
+      <h2 id="model-heading">如何理解个体免疫</h2>
+      <p class="immune-equation"><i>Y</i><sub>i</sub> = <i>f</i><sub>i</sub>(<i>X</i>, <i>S</i><sub>i</sub>, <i>t</i>)</p>
+      <p>面对同一种病毒，两个人的症状可能相差很大。即使是同一个人，几年后再次接触这种病毒时，免疫应答也可能不同。我们用这个公式来思考其中的原因。</p>
+    </div>
+    <dl>
+      <div><dt>i</dt><dd>我们研究的某一个人。</dd></div>
+      <div><dt>X</dt><dd>一次暴露或干预，例如感染、疫苗接种或治疗。</dd></div>
+      <div><dt>S<sub>i</sub></dt><dd>这个人在暴露或干预前的免疫状态，其中保留了既往免疫经历的影响。</dd></div>
+      <div><dt>t</dt><dd>从暴露或干预开始到观察时所经过的时间。</dd></div>
+      <div><dt>Y<sub>i</sub></dt><dd>在这一时点测量的结果，例如抗体水平或症状的严重程度。</dd></div>
+      <div><dt>f<sub>i</sub></dt><dd>我们希望揭示的个体免疫规律，即这个人的初始免疫状态与外界刺激如何共同决定应答随时间的变化。</dd></div>
+    </dl>
   </section>
-</main>
+</div>
 ```

@@ -16,7 +16,7 @@ body-classes: people-page
 <h2 class="group-lead-title">Group Leader</h2>
 <div class="pi-overview">
 <figure class="pi-portrait">
-<img src="images/people/yupeng.png" alt="Portrait of Yupeng Feng, Principal Investigator of FengLab">
+<img src="images/people/yupeng.JPG" alt="Portrait of Yupeng Feng, Principal Investigator of FengLab">
 </figure>
 <div class="pi-profile">
 <h2 id="pi-heading">Yupeng Feng, Ph.D.</h2>

@@ -9,27 +9,27 @@ body-classes: "research-page zh-page"
 ```{=html}
 <main class="research-main">
 <header class="research-hero">
-<p class="research-kicker">我们的科学研究</p>
-<h1>从免疫基态<br>到免疫结局。</h1>
-<p class="research-lead">为什么不同个体面对相同的生物学挑战会产生不同的免疫反应？我们研究既有免疫状态如何与疫苗、感染及其他扰动相互作用，进而塑造人类免疫反应的强度、质量、广度和持久性。</p>
+<p class="research-kicker">研究方向</p>
+<h1>免疫基态如何<br>影响免疫保护</h1>
+<p class="research-lead">在接种疫苗之前，年龄、既往感染和肠道微生物群已经塑造了每个人的免疫基态。我们研究这一基态如何影响哪些细胞参与应答、产生怎样的抗体，以及免疫保护能持续多久。</p>
 </header>
 
 <figure class="research-illustration">
-<img src="../images/research/fenglab-research-overview.png" alt="从人类个体免疫基态，经过 B 细胞与抗体应答、微生物组与免疫互作，到精准疫苗策略的研究图景">
+<img src="../images/research/individual-immune-responses.png" alt="三位不同年龄的人、单核细胞、淋巴细胞和糖基化抗体由曲线相连，曲线分叉代表不同的免疫应答" width="1983" height="793" fetchpriority="high">
 </figure>
 
 <section class="research-question" aria-labelledby="research-question-heading">
 <p class="research-section-label">核心科学问题</p>
 <div>
-<h2 id="research-question-heading">我们能否理解、预测并最终改善个体免疫反应？</h2>
-<p>我们将挑战发生前的免疫状态与随后展开的细胞应答轨迹联系起来，从群体平均走向具有机制基础的个体化人类免疫模型。</p>
+<h2 id="research-question-heading">哪些免疫特征能预测应答？哪些真正影响了应答？</h2>
+<p>我们比较同一个人在疫苗接种或感染前后的样本，再通过实验检验，改变特定的细胞状态或信号能否改变免疫应答。</p>
 </div>
 </section>
 
 <section class="research-programs" aria-labelledby="programs-heading">
 <div class="research-heading-row">
 <p class="research-section-label">研究方向</p>
-<h2 id="programs-heading">四个相互连接的研究尺度</h2>
+<h2 id="programs-heading">四个研究方向</h2>
 </div>
 
 <article class="research-program">
@@ -86,7 +86,7 @@ body-classes: "research-page zh-page"
 </ul>
 </div>
 <figure class="program-illustration">
-<img src="../images/research/microbiome-immunity-line.png" alt="肠道微生物及代谢产物调控 T 细胞、B 细胞和抗体生成的线描图">
+<img src="../images/research/gut-immune-interface.png" alt="肠道微生物位于肠上皮上方，下方可见代谢物、免疫细胞和抗体" width="1706" height="922" loading="lazy">
 </figure>
 </article>
 

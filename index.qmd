@@ -1,13 +1,13 @@
 ---
 title: "Feng Lab"
-description: "Discovering, predicting, and designing the future of human immune health."
+description: "Genetics, development, environment and experience shape each person’s immune system. We study the biological principles behind these differences to predict how immunity changes in health and disease and to design ways to influence it."
 page-layout: full
 toc: false
 body-classes: home-page
 ---
 
 ```{=html}
-<main class="home" aria-labelledby="home-title">
+<div class="home" aria-labelledby="home-title">
   <nav class="home-navbar" aria-label="Primary navigation">
     <div class="home-nav-links">
       <a href="insights.qmd">Insights</a>
@@ -23,17 +23,37 @@ body-classes: home-page
     </div>
   </nav>
 
-  <h1 id="home-title">Feng Lab</h1>
-
-  <section class="home-layout" aria-label="Feng Lab mission and scientific framework">
-    <div class="mission-note">
-      <p>Every individual carries a unique immune system, shaped by shared biological principles, genetics, development, environment, and life experiences.</p>
-      <p>Our goal is to uncover the algorithms that govern these immune systems, enabling a future in which immune health can be understood, predicted, and improved for every individual.</p>
-    </div>
+  <div class="home-layout">
+    <header class="home-intro">
+      <p class="home-field">Human systems immunology</p>
+      <h1 id="home-title">Feng Lab</h1>
+      <p class="home-question">What makes each person’s immune system unique?</p>
+      <p class="home-summary">Genetics, development, environment and experience shape each person’s immune system. We study the biological principles behind these differences to predict how immunity changes in health and disease and to design ways to influence it.</p>
+      <div class="home-actions">
+        <a href="research.qmd">Our research <span aria-hidden="true">→</span></a>
+        <a href="publications.qmd">Publications <span aria-hidden="true">→</span></a>
+      </div>
+    </header>
 
     <figure class="philosophy-figure">
-      <img src="images/fenglab-Philosophy.png" alt="Feng Lab philosophy: discover individual immune functions, predict outcomes from inputs, and design inputs for desired outcomes">
+      <img src="images/individual-immunity.png" alt="The function f sub i connects three goals. Map immune states, explain mechanisms and design interventions.">
     </figure>
+  </div>
+
+  <section class="immune-model" aria-labelledby="model-heading">
+    <div>
+      <h2 id="model-heading">A model of individual immunity</h2>
+      <p class="immune-equation"><i>Y</i><sub>i</sub> = <i>f</i><sub>i</sub>(<i>X</i>, <i>S</i><sub>i</sub>, <i>t</i>)</p>
+      <p>Two people exposed to the same virus may have very different symptoms. Even the same person may respond differently years later. This equation gives us a way to ask why.</p>
+    </div>
+    <dl>
+      <div><dt>i</dt><dd>The individual we are studying.</dd></div>
+      <div><dt>X</dt><dd>An exposure or intervention, such as an infection, a vaccine or a treatment.</dd></div>
+      <div><dt>S<sub>i</sub></dt><dd>That person’s immune state before the exposure, shaped in part by past encounters.</dd></div>
+      <div><dt>t</dt><dd>Time since the exposure or intervention.</dd></div>
+      <div><dt>Y<sub>i</sub></dt><dd>The outcome we measure at that time, such as an antibody level or symptom severity.</dd></div>
+      <div><dt>f<sub>i</sub></dt><dd>The biological rules we seek to uncover. They describe how this person’s starting state and exposure together shape the outcome over time.</dd></div>
+    </dl>
   </section>
-</main>
+</div>
 ```

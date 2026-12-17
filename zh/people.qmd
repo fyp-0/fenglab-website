@@ -16,14 +16,14 @@ body-classes: "people-page zh-page"
 <h2 class="group-lead-title">课题组负责人</h2>
 <div class="pi-overview">
 <figure class="pi-portrait">
-<img src="../images/people/yupeng.png" alt="FengLab 首席研究员冯玉鹏">
+<img src="../images/people/yupeng.JPG" alt="FengLab 首席研究员冯玉鹏">
 </figure>
 <div class="pi-profile">
 <h2 id="pi-heading">冯玉鹏，博士</h2>
 <dl class="pi-details">
 <div>
 <dt>职位</dt>
-<dd>特聘研究员</dd>
+<dd>研究员</dd>
 </div>
 <div>
 <dt>单位</dt>
